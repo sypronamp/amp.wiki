@@ -1,21 +1,10 @@
 Mapping 
 
-. Arlobot : roslaunch arlobot_bringup minimal.launch --Screen 
+. Arlobot : 
+* ssh amp@192.168.90.33
+* roslaunch amp mapping.launch
+* roslaunch amp save_map.launch (after building the map)
 
-. Mapping and delete DB: roslaunch rtabmap_ros demo_turtlebot_mapping.launch  args:="--delete_db_on_start" 
-
-. Mapping on current DB: roslaunch rtabmap_ros demo_turtlebot_mapping.launch  
-
-. RVIZ: roslaunch rtabmap_ros demo_turtlebot_rviz.launch 
-
-Localization
-
-. Manual Move:  roslaunch turtlebot_teleop keyboard_teleop.launch 
-
-. Save Map: rosrun map_server map_saver -f /home/ros/rtab_maps/1 
-
-. Close All 
-
-. roslaunch turtlebot_gazebo turtlebot_world.launch 
-
-. roslaunch turtlebot_rtabmap_simulation turtlebot_rtabmap_navigation.launch 
+. Host:
+* roslaunch amp rviz_2d.launch
+* roslaunch amp keyboard.launch (and move around until map is good)
