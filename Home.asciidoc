@@ -3,7 +3,7 @@ Mapping
 . Arlobot : 
 * ssh amp@192.168.90.33
 * roslaunch amp mapping.launch
-* roslaunch amp save_map.launch (after building the map)
+* rosrun map_server map_saver -f /home/amp/rtab_maps/1  (after building the map)
 
 . Host:
 * roslaunch amp rviz_2d.launch
